@@ -21,7 +21,7 @@ eigenscript path/to/script.eigs
 - `eigenlsp` — the LSP server (point your editor at it via the bundled VS Code / Vim grammars in [the main repo](https://github.com/InauguralSystems/EigenScript/tree/main/editors))
 - The standard library at `$(brew --prefix)/lib/eigenscript/` (imported as `import calculus`, `import json`, etc.)
 
-The formula runs the default `make install` build, so the optional HTTP/model/DB server extensions are off. `import http` works, but its server builtins (`start_server`, `route_get`, …) require the `make full` build, which the tap does not ship.
+The formula ships the hosted release, including lazy SDL2 support. The HTTP and socket builtins require `make server`. PostgreSQL also requires libpq and `make server-db`.
 
 ## Platforms
 
