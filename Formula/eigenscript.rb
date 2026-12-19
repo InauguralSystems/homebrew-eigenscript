@@ -1,8 +1,8 @@
 class Eigenscript < Formula
   desc "Bytecode VM language with copy-and-patch JIT, observers, and temporal queries"
   homepage "https://github.com/InauguralSystems/EigenScript"
-  url "https://github.com/InauguralSystems/EigenScript/archive/refs/tags/v0.48.0.tar.gz"
-  sha256 "7671f40dc6c32ebe1a1a1b5abc96adb6a50c16e31395833eb26cd3319751eb6c"
+  url "https://github.com/InauguralSystems/EigenScript/archive/refs/tags/v0.49.0.tar.gz"
+  sha256 "7f6551ff5bcea5acb3f2964a53d13810e6d17c414c18e1db1f07105032626f95"
   license "MIT"
   head "https://github.com/InauguralSystems/EigenScript.git", branch: "main"
 
